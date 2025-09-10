@@ -1,8 +1,10 @@
 import React from 'react'
-
+import Header from '../components/Header'
 const Sub1 = () => {
   return (
-    <div>Sub1 Here is the Sub Page1</div>
+    <>
+      <Header />
+    </>
   )
 }
 
